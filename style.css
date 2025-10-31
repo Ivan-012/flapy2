@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom, #4ec0ca, #ffffff);
+  font-family:'Poppins', sans-serif;
+}
+
+canvas {
+  background: #70c5ce;
+  border: 2px solid #333;
+  border-radius: 10px;
+}
